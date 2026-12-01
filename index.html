@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rex.hubs - rex.hub.com | Shop, Sell & Boost</title>
+<meta name="description" content="Rex.hubs - Premium Connectivity & Resources - Shop goods, start your business, boost TikTok, Instagram, Facebook at rex.hub.com - Benin City, Edo State">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial;background:#0f0f0f;color:#fff}
+header{background:#111;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10;border-bottom:2px solid #f5c518}
+.logo{font-weight:900;font-size:22px}.logo span{color:#f5c518}.domain{background:#f5c518;color:#000;padding:6px 12px;border-radius:999px;font-weight:800;text-decoration:none}
+.hero{padding:36px 18px;text-align:center;background:radial-gradient(circle at top,#2a2100,#0f0f0f)}
+.hero h1{font-size:34px;margin:10px 0}.hero p{color:#ccc}.btn{background:#f5c518;color:#000;border:0;padding:13px 20px;border-radius:12px;font-weight:800;cursor:pointer;width:100%;margin-top:10px}
+.card{background:#1c1c1c;border:1px solid #333;border-radius:16px;padding:16px;margin:14px}
+input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #444;background:#222;color:#fff;margin:8px 0}
+label{font-size:13px;color:#f5c518;font-weight:700}.pill{display:inline-block;background:#222;border:1px solid #444;padding:8px 12px;border-radius:999px;margin:4px;cursor:pointer}.pill.active{background:#f5c518;color:#000}
+.priceBox{background:#fff8d6;color:#000;border-radius:12px;padding:14px;text-align:center;margin-top:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.small{font-size:13px;color:#bbb;line-height:1.5}
+.walletBal{font-size:32px;font-weight:900;color:#f5c518;text-align:center}
+footer{text-align:center;padding:20px;color:#888;font-size:13px}
+@media(min-width:700px){.wrap{max-width:900px;margin:auto}.hero h1{font-size:48px}}
+</style></head>
+<body>
+<header><div class="logo">🦖 Rex<span>.hubs</span></div><a class="domain" href="https://rex.hub.com">🌐 rex.hub.com</a></header>
+<div class="wrap">
+<div class="hero"><div style="font-size:60px">🦖</div><h1>Shop Goods.<br>Start Your Business.<br>Grow Your Socials.</h1><p><b>TORRESREX HUB - Premium Connectivity & Resources</b><br>Benin City, Edo State | WhatsApp: 09034397882</p><p>🔍 Search on Google: <b>rex.hub.com</b></p></div>
+
+<div class="card"><h2>🚀 Boost Social Media</h2><p class="small">Choose platform, service, quantity. Price updates live.</p>
+<label>Platform</label><div id="platforms"></div>
+<label>Service</label><div id="services"></div>
+<label>Quantity (e.g. 5000)</label><input id="qty" type="number" value="5000" oninput="calc()">
+<label>Your Link (TikTok / Instagram post or profile)</label><input id="link" placeholder="Paste your TikTok / Instagram link here">
+<div class="priceBox"><div style="font-size:13px">Estimated Price</div><div id="estPrice" style="font-size:30px;font-weight:900">₦1,500</div><div id="breakdown" style="font-size:13px">5,000 Views x ₦0.30 = ₦1,500</div><div style="font-size:12px;margin-top:6px">This is just a preview. Tap 'Pay Now' to complete your boost.</div></div>
+<label>Pay With</label><select id="payMethod"><option>Pay from Wallet Balance</option><option>Pay Directly with Opay - 9034397882</option><option>Pay on Delivery (Benin City)</option></select>
+<button class="btn" onclick="payNow()">💳 Pay Now - Complete Boost</button><p id="payMsg" class="small"></p></div>
+
+<div class="card"><h2>👛 My Wallet</h2><p class="small">Fund your wallet once, boost anytime without paying again.</p><div class="walletBal" id="bal">₦0</div><p style="text-align:center" class="small">Balance</p>
+<label>Fund Amount</label><div><span class="pill" onclick="setAmt(1000)">₦1,000</span><span class="pill" onclick="setAmt(2000)">₦2,000</span><span class="pill" onclick="setAmt(5000)">₦5,000</span><span class="pill" onclick="setAmt(10000)">₦10,000</span></div>
+<input id="fundAmt" type="number" value="5000"><button class="btn" onclick="fund()">Fund Wallet with Opay</button>
+<div style="background:#222;padding:12px;border-radius:10px;margin-top:10px"><b>Pay to:</b><br>Opay: <b>9034397882</b><br>Name: <b>Marvel Richard Osaigbovo</b><br>After sending, tap "I Have Sent It" and WhatsApp us: 09034397882</div><p id="fundMsg" class="small"></p></div>
+
+<div class="card"><h2>🛍️ Marketplace</h2><p class="small">Rex.hubs is the marketplace owner. We connect buyers & sellers.<br><b>No products yet.</b> Be the first seller to list on Rex.hubs!</p><label>Business Name</label><input placeholder="Your business name"><label>WhatsApp Number</label><input placeholder="e.g. 0903..."><label>What do you sell?</label><input placeholder="e.g. Clothes, Phones, Food"><button class="btn" onclick="alert('Thanks! Message Rex.hubs on WhatsApp 09034397882 to complete your seller registration.')">Become a Seller</button></div>
+
+<div class="card"><h2>💳 Payment Methods</h2><p class="small"><b>Opay (Recommended):</b> 9034397882 - Marvel Richard Osaigbovo<br><b>PalmPay:</b> Ask on WhatsApp<br><b>Pay on Delivery:</b> Available in Benin City<br><b>Paystack / Flutterwave:</b> Coming Soon</p><a class="btn" style="display:block;text-align:center;text-decoration:none" href="https://wa.me/2349034397882?text=Hello%20Rex.hubs%20I%20want%20to%20order">Chat on WhatsApp - 09034397882</a></div>
+
+<div class="card"><h2>🌐 Find Us Online</h2><p class="small">1. Open Google or your browser<br>2. Type: <b>rex.hub.com</b><br>3. Click Rex.hubs to shop & boost</p></div>
+</div>
+<footer>© Rex.hubs - Benin City, Edo State, Nigeria<br>WhatsApp: 09034397882 | Opay: 9034397882 - Marvel Richard Osaigbovo<br>www.rex.hub.com</footer>
+<script>
+let platform='TikTok', service='Views', balance=0;
+let prices={Views:0.30,Likes:0.50,Followers:1.50,Comments:0.80,Shares:0.60,Favourites:0.50};
+let plats=['TikTok','Instagram','Facebook','YouTube','WhatsApp','Telegram','X'];
+let servs=['Views','Likes','Comments','Followers','Favourites','Shares'];
+function render(){document.getElementById('platforms').innerHTML=plats.map(p=>`<span class="pill ${p==platform?'active':''}" onclick="platform='${p}';render();calc()">${p}</span>`).join('');
+document.getElementById('services').innerHTML=servs.map(s=>`<span class="pill ${s==service?'active':''}" onclick="service='${s}';render();calc()">${s}</span>`).join('');}
+function calc(){let q=parseInt(document.getElementById('qty').value||0);let per=prices[service];let total=Math.round(q*per);document.getElementById('estPrice').innerText='₦'+total.toLocaleString();document.getElementById('breakdown').innerText=q.toLocaleString()+' '+service+' x ₦'+per.toFixed(2)+' = ₦'+total.toLocaleString();}
+function setAmt(v){document.getElementById('fundAmt').value=v;}
+function fund(){let a=parseInt(document.getElementById('fundAmt').value||0);balance+=a;document.getElementById('bal').innerText='₦'+balance.toLocaleString();document.getElementById('fundMsg').innerText='✅ Send ₦'+a.toLocaleString()+' to Opay 9034397882 (Marvel Richard Osaigbovo) then tap I Have Sent It on WhatsApp. Your wallet will be credited after confirmation.';}
+function payNow(){let q=parseInt(document.getElementById('qty').value||0);let total=Math.round(q*prices[service]);let method=document.getElementById('payMethod').value;if(method.includes('Wallet')){if(balance>=total){balance-=total;document.getElementById('bal').innerText='₦'+balance.toLocaleString();document.getElementById('payMsg').innerText='✅ Boost ordered! '+q.toLocaleString()+' '+service+' on '+platform+' - Paid from Wallet. Status: Processing. We will confirm on WhatsApp.';}else{document.getElementById('payMsg').innerText='⚠️ Wallet balance low. Fund wallet first, or choose Pay Directly with Opay.';}}else{document.getElementById('payMsg').innerText='✅ Order created! Send ₦'+total.toLocaleString()+' to Opay 9034397882 (Marvel Richard Osaigbovo) and message 09034397882 on WhatsApp with your link. Status: Pending Payment.';}}
+render();calc();
+</script></body></html>
